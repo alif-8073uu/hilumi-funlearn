@@ -9,6 +9,7 @@
   --font-sans: "Nunito", system-ui, sans-serif;
   --font-display: "Fredoka", "Nunito", sans-serif;
   --font-fun: "Lilita One", "Fredoka", sans-serif;
+  --font-feature: "Times New Roman", Times, serif;
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
