@@ -9,7 +9,7 @@
   --font-sans: "Nunito", system-ui, sans-serif;
   --font-display: "Fredoka", "Nunito", sans-serif;
   --font-fun: "Lilita One", "Fredoka", sans-serif;
-  --font-feature: "Times New Roman", Times, serif;
+  --font-feature: Georgia, "Times New Roman", serif;
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -96,6 +96,7 @@
 }
 
 @utility bg-lumi { background-image: var(--gradient-lumi); }
+.lobby-feature-title { font-family: var(--font-feature); }
 @utility bg-flame { background-image: var(--gradient-flame); }
 @utility shadow-glow { box-shadow: var(--shadow-glow); }
 @utility glass {

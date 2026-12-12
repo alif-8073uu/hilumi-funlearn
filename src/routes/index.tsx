@@ -65,7 +65,7 @@ function Lobby() {
         {FEATURES.map((f) => (
           <Link key={f.to} to={f.to} className="glass group rounded-3xl p-5 transition hover:shadow-glow">
             <div className="text-4xl">{f.emoji}</div>
-            <h2 className="mt-2 font-feature text-xl font-bold group-hover:text-primary">{f.title}</h2>
+            <h2 className="lobby-feature-title mt-2 text-xl font-bold group-hover:text-primary">{f.title}</h2>
             <p className="text-sm text-muted-foreground">{f.desc}</p>
           </Link>
         ))}
